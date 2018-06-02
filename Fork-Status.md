@@ -2,7 +2,9 @@
 
 This is a detailed explanation of this fork. I didn't want to terribly clutter the README with it. The original maintainer of this wonderful project has been inactive for almost 2.5 years. This is very unfortunate. I forked quite a while ago and have been maintaining my own modifications. I have recently begun using ZSH more and will thus maintain this fork actively from now on. I will try to check into github regularly, though I can't make a guarantee it will be daily.
 
-I am a python programmer with a fair amount of shell experience. I am unfortunately not well versed in Haskell. I can thus **ONLY** personally guarantee the python version (and of course the zsh file). I will have to rely on PRs from Haskell programmers to keep the Haskell version level with `gitstatus.py` . I will list the detailed gitstatus interface in issue #5 and likely keep that ticket open for questions/feedback/discussion.
+I am a python programmer with a fair amount of shell experience. I am unfortunately not well versed in Haskell. I can thus **ONLY** personally guarantee the python version (and of course the zsh file). 
+
+I will have to rely on PRs from Haskell programmers to keep the Haskell version level with `gitstatus.py` . I will list the detailed gitstatus interface in issue #5 and likely keep that ticket open for questions/feedback/discussion. If you want to contribute by all means make a PR and discuss it with me.
 
 ## Feature Status
 
