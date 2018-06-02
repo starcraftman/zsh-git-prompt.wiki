@@ -12,6 +12,7 @@ I am a python programmer with a fair amount of shell experience. I am not unfort
 - Stashed number support.
 - Local indicator support.
 - Upstream display support.
+- Customizing prefix hash.
 
 ## Notable Features Added
 - Complete rewrite of `gitstatus.py` for readability and improved performance. Notably eliminated all subprocess calls, now parse STDIN.
