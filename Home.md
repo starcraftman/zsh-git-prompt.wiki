@@ -1,4 +1,4 @@
-## Words from maintainer
+## Words from the Maintainer
 
 This is a detailed explanation of this fork. I didn't want to terribly clutter the README with it. The original maintainer of this wonderful project has been inactive for almost 2.5 years. This is very unfortunate. I forked quite a while ago and have been maintaining my own modifications. I have recently begun using ZSH more and will thus maintain this fork actively from now on. I will try to check into github regularly, though I can't make a guarantee it will be daily.
 
