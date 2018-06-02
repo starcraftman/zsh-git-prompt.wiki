@@ -32,4 +32,4 @@ I am a python programmer with a fair amount of shell experience. I am not unfort
 
 - Ability to customize the prefix hash character (probably not often used). Only on python at this time.
 
-Due to the rewrite there may be regressions or changes in behaviour, if you feel they should be fixed make an issue. If you want to help and have an idea, make a PR by all means.
+Due to the rewrite there may be regressions or changes in behaviour, if you encounter them please make an issue. If you want to help and have an idea, make a PR by all means.
