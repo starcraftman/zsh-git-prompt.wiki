@@ -2,12 +2,13 @@
 
 This is a detailed explanation of this fork. I didn't want to terribly clutter the README with it. The original maintainer of this wonderful project has been inactive for almost 2.5 years. This is very unfortunate. I forked quite a while ago and have been maintaining my own modifications. I have recently begun using ZSH more and will thus maintain this fork actively for now.
 
-I am a python programmer with a fair amount of shell experience. I am not unfortunately well versed in Haskell. I will have to rely on PRs from Haskell programmers to keep the Haskell version level with gitstatus.py . I will list the detailed gitstatus interface in issue #5 and likely keep that ticket open for questions/feedback.
+I am a python programmer with a fair amount of shell experience. I am not unfortunately well versed in Haskell. I will have to rely on PRs from Haskell programmers to keep the Haskell version level with `gitstatus.py` . I will list the detailed gitstatus interface in issue #5 and likely keep that ticket open for questions/feedback.
 
 ## Feature Status
 
-Python: All features below are present when using `gitstatus.py`.
-Haskell: Still compiles and works but currently lacks:
+**Python**: All features below are present when using `gitstatus.py`.
+
+**Haskell**: Still compiles and works but currently lacks:
 - Stashed number support.
 - Local indicator support.
 - Upstream display support.
@@ -28,5 +29,7 @@ Haskell: Still compiles and works but currently lacks:
 ![image](https://user-images.githubusercontent.com/470400/40869339-52ae782c-65e7-11e8-89a9-2e053b3f8198.png)
 
 - Added ability to set python interpreter used to run `gitstatus.py`, `ZSH_GIT_PROMPT_PYBIN=/path/to/interp`
+
+- Ability to customize the prefix hash character (probably not often used). Only on python at this time.
 
 Due to the rewrite there may be regressions or changes in behaviour, if you feel they should be fixed make an issue. If you want to help and have an idea, make a PR by all means.
