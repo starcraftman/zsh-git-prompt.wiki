@@ -1,0 +1,32 @@
+## Words from maintainer
+
+This is a detailed explanation of this fork. I didn't want to terribly clutter the README with it. The original maintainer of this wonderful project has been inactive for almost 2.5 years. This is very unfortunate. I forked quite a while ago and have been maintaining my own modifications. I have recently begun using ZSH more and will thus maintain this fork actively for now.
+
+I am a python programmer with a fair amount of shell experience. I am not unfortunately well versed in Haskell. I will have to rely on PRs from Haskell programmers to keep the Haskell version level with gitstatus.py . I will list the detailed gitstatus interface in issue #5 and likely keep that ticket open for questions/feedback.
+
+## Feature Status
+
+Python: All features below are present when using `gitstatus.py`.
+Haskell: Still compiles and works but currently lacks:
+- Stashed number support.
+- Local indicator support.
+- Upstream display support.
+
+## Notable Features Added
+- Complete rewrite of `gitstatus.py` for readability and improved performance. Notably eliminated all subprocess calls, now parse STDIN.
+- Complete unit testing of `gitstatus.py`. Standard python testing setup of: tox + pytest + flake8 + pylint.
+- Travis tests against supported python versions: 2.7, 3.4, 3.5, 3.6.
+- Compatability with git 2.17+ (common recurring problem noted on main repo)
+
+- Added indicator to show # of stashes on the repository. 
+![image](https://user-images.githubusercontent.com/470400/40877610-e0e001fa-6651-11e8-9eec-55150198553e.png)
+
+- Added indicator to show if the branch has any tracking set (i.e. it is assumed local). It is possible you pushed it without `-u` and thus no tracking set.
+![image](https://user-images.githubusercontent.com/470400/40877633-2b3f72ee-6652-11e8-92a0-322b8bc8c45a.png)
+
+- Added option to see the upstream remote currently tracked. You may choose to either always see `remote/branch` or just see `remote` when the branch matches the local one.
+![image](https://user-images.githubusercontent.com/470400/40869339-52ae782c-65e7-11e8-89a9-2e053b3f8198.png)
+
+- Added ability to set python interpreter used to run `gitstatus.py`, `ZSH_GIT_PROMPT_PYBIN=/path/to/interp`
+
+Due to the rewrite there may be regressions or changes in behaviour, if you feel they should be fixed make an issue. If you want to help and have an idea, make a PR by all means.
