@@ -33,3 +33,12 @@ I am a python programmer with a fair amount of shell experience. I am not unfort
 - Ability to customize the prefix hash character (probably not often used). Only on python at this time.
 
 Due to the rewrite there may be regressions or changes in behaviour, if you encounter them please make an issue. If you want to help and have an idea, make a PR by all means.
+
+## Python Implementation Speed
+
+I've done some testing on `gitstatus.py` comparing rewrite to old one. These are my thoughts:
+- The current version is faster, the old one made far too many subprocess.Popen calls.
+- Python is not really designed to be invoked so frequently on every prompt. The startup cost of invoking the interpreter is rather heavy. It now makes up a good portion of the time spent.
+- If you have the choice between python 2 and python 3, always use python 2. It seems to have lower overhead on startup. This is the default `python` still on most systems so no need for action.
+- The current version makes no subprocess calls if STDIN is connected and either parses for info or reads files. There may be optimizations to make in the future but I believe we are near the floor of how efficiently it can go.
+- While I like python, I personally would have probably not used it for this case. I would have probably written a small C/C++ program to handle the parsing and built with CMake. Alternatively, an even better solution would be completely processing in shell/zsh, that is a bit tedious though.
