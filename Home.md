@@ -15,6 +15,8 @@ I will have to rely on PRs from Haskell programmers to keep the Haskell version 
 - Local indicator support.
 - Upstream display support.
 - Customizing prefix hash.
+- Merging indicator support.
+- Rebase indicator support.
 
 ## Notable Features Added
 - Complete rewrite of `gitstatus.py` for readability and improved performance. Notably eliminated all subprocess calls, now parse STDIN.
@@ -34,6 +36,10 @@ I will have to rely on PRs from Haskell programmers to keep the Haskell version 
 - Added ability to set python interpreter used to run `gitstatus.py`, `ZSH_GIT_PROMPT_PYBIN=/path/to/interp`
 
 - Ability to customize the prefix hash character (probably not often used). Only on python at this time.
+
+- Merging indicator appears any time you are merging. ![image](https://user-images.githubusercontent.com/470400/40984411-d91c9522-68af-11e8-9bd7-939851ab91fb.png)
+
+- Rebase indicator appears during rebases, shows the current and total number of commits to work through. ![image](https://user-images.githubusercontent.com/470400/40984380-c1a0f3ac-68af-11e8-95dd-72cedd99bc76.png)
 
 Due to the rewrite there may be regressions or changes in behaviour, if you encounter them please make an issue. If you want to help and have an idea, make a PR by all means.
 
