@@ -49,5 +49,6 @@ I've done some testing on `gitstatus.py` comparing rewrite to old one. These are
 - The current version is faster, the old one made far too many subprocess.Popen calls.
 - Python is not really designed to be invoked so frequently on every prompt. The startup cost of invoking the interpreter is rather heavy. It now makes up a good portion of the time spent.
 - If you have the choice between python 2 and python 3, always use python 2. It seems to have lower overhead on startup. This is the default `python` still on most systems so no need for action.
+- It is likely that the `pypy` interpreter is faster than python2, just install and override python. I won't be providing any testing against that for now, should work.
 - The current version makes no subprocess calls if STDIN is connected and either parses for info or reads files. There may be optimizations to make in the future but I believe we are near the floor of how efficiently it can go.
 - While I like python, I personally would have probably not used it for this case. I would have probably written a small C/C++ program to handle the parsing and built with CMake. Alternatively, an even better solution would be completely processing in shell/zsh, that is a bit tedious though.
